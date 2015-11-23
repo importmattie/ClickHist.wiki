@@ -38,7 +38,23 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 ## For the CHAD implementation:
 
-(Coming soon!)
+In addition to the above, CHAD also needs a functioning ClickHistDo (in the file ClickHistDo_IDV.py):
+
+ClickHistDo(lons,lats,times,**kwargs)
+
+<b>lons</b>: an array containing the longitudes of the x and y data passed to ClickHist
+<b>lats</b>: an array containing the latitudes of the x and y data passed to ClickHist
+<b>times</b>: an array containing the times of the x and y data passed to ClickHist
+
+### **kwargs (optional keyword arguments):
+
+<b>xVarName</b> and <b>yVarName</b>: Variable names to be used in the output IDV bundle files. Defaults are 'xVar' and 'yVar'.
+
+<b>xPer</b> and <b>yPer</b>: Data percentiles for xData and yData so that the filenames can be properly descriptive
+
+<b>metadata</b>: Text description that will pop-up when the IDV bundle is loaded
+
+These two pieces are assembled in the final cell of the CHAD notebook. ClickHist.setDo() takes a ClickHistDo module and stores it so that when the time comes, those instructions can be executed.
 
 # Output
 
