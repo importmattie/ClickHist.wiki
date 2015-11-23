@@ -1,6 +1,6 @@
-[[System Requirements|internal-ref]]
+[[System Requirements]]
 
-# System Requirements [[internal-ref]]
+# System Requirements
 
 OS X or Linux<br>
 Python 2.7 (with [matplotlib](http://matplotlib.org/) and [numpy](http://www.numpy.org/) packages, Python 3.x support in planning)<br>
