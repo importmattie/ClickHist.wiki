@@ -22,7 +22,7 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 <b>xData</b>,<b>yData</b>: the x and y data locations of each scatter point. ClickHist will flatten an n-dimensional array to 1 dimension.
 
-<u>**kwargs (optional keyword arguments):</u>
+# **kwargs (optional keyword arguments):
 
 <b>maxPlottedInBin</b>: the maximum number of points plotted in any given bin. The histogram calculation will still use all points, but this is useful to avoid drawing so many points that it is impossible to distinguish between them in densely populated bins. Default is 1000.
 
