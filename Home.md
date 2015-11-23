@@ -6,6 +6,10 @@ Python 2.7 (with [matplotlib](http://matplotlib.org/) and [numpy](http://www.num
 
 Note: Python 2.7 and IPython Notebook are included with [anaconda](https://store.continuum.io/cshop/anaconda/), which is probably the fastest way to get requirements up to speed.
 
+For the CHAD implementation:
+
+Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
+
 ### Setup
 
 After downloading the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now), run 'ipython notebook' within your .../ClickHist/ folder. From there, you can test ClickHist by simply opening the ClickHistLoader_RandomData IPython notebook and run it!
@@ -32,6 +36,30 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 <b>xFmtStr</b> and <b>yFmtStr</b>: Format strings to indicate how the axis labels should appear. Default is "{:.1f}", or 1 number after the decimal point. (For more information on Python format strings, see here.)
 
+For the CHAD implementation:
+
+(Coming soon!)
+
+### Output
+
+For the CHAD implementation:
+
+After a successful second click, CHAD should output an .xidv bundle in the .../ClickHist/Bundles/ folder as well as an .isl file in the .../ClickHist/Bundles/Images/ folder. The format for the filename is as follows:
+
+xVar_yVar_percentileXVar_percentileYVar_degE_degN_YYYYMMDD_HHMM.xidv
+
+<b>xVar</b>, <b>yVar</b>: The x and y variable names used in the CHAD that generated this file
+
+<b>percentileXVar</b>, <b>percentileYVar</b>: The percentiles into which the particular x and y data fall, calculated using all data that was loaded upon that CHAD's creation
+
+<b>degE</b>, <b>degN</b>: The central location of the event (degrees West are 360-degE while degrees South are negative)
+
+<b>YYYYMMDD_HHMM</b>: The year, month, day, hour, and minute of the event upon which the bundle's time axis is centered
+
+Running the .isl script in the .../ClickHist/Bundles/Images/ folder will generate a movie, still image, and .zidv bundle whose names match the .xidv bundle. While the movie and image appear in the .../ClickHist/Bundles/Images/ folder, the .zidv bundle appears in the .../ClickHist/Bundles/ folder.
+
+(For help with Unidata's IDV and how to use .xidv and .zidv bundles as well as .isl scripts, see the [official IDV documentation](http://www.unidata.ucar.edu/software/idv/docs/userguide/toc.html#index.html).)
+
 ### Editing the ClickHistLoader
 
 In general, an effort has been made to make the user-editable parts of the notebooks in the first cell and not elsewhere. If you can find an instance of something that is likely to be changed in another implementation and should be moved to the first cell, please let me know.
@@ -39,4 +67,3 @@ In general, an effort has been made to make the user-editable parts of the noteb
 ### Creating a Custom ClickHistDo
 
 (Coming soon! For an example of one, look at ClickHist_IDV.py and ClickHistDo_IDV.py.)
-
