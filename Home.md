@@ -42,7 +42,7 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 # Output
 
-For the CHAD implementation:
+## For the CHAD implementation:
 
 After a successful second click, CHAD should output an .xidv bundle in the .../ClickHist/Bundles/ folder as well as an .isl file in the .../ClickHist/Bundles/Images/ folder. The format for the filename is as follows:
 
