@@ -10,7 +10,7 @@ Note: Python 2.7 and IPython Notebook are included with [anaconda](https://store
 
 [netCDF4](https://github.com/Unidata/netcdf4-python) Python Package
 
-If you use the anaconda installer, please note that you must manually download netCDF4 using 'conda install netCDF4' in a terminal
+(If you use the anaconda installer, please note that you must manually download netCDF4 using 'conda install netCDF4' in a terminal)
 
 Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
 
