@@ -6,6 +6,10 @@ Python 2.7 (with [matplotlib](http://matplotlib.org/) and [numpy](http://www.num
 
 Note: Python 2.7 and IPython Notebook are included with [anaconda](https://store.continuum.io/cshop/anaconda/), which is probably the fastest way to get requirements up to speed.
 
+If you do use the anaconda installer, please note that you must manually download the netCDF4 package using the following command:
+
+conda install netCDF4
+
 ## For the CHAD implementation:
 
 Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
