@@ -1,3 +1,5 @@
+All questions can be posted on GitHub as an issue or E-mailed to [Matthew Niznik](mailto:matthew.niznik9@gmail.com)
+
 # System Requirements
 
 OS X or Linux<br>
