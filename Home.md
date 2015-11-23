@@ -1,4 +1,4 @@
-### System Requirements
+# System Requirements
 
 OS X or Linux<br>
 Python 2.7 (with [matplotlib](http://matplotlib.org/) and [numpy](http://www.numpy.org/) packages, Python 3.x support in planning)<br>
@@ -6,15 +6,15 @@ Python 2.7 (with [matplotlib](http://matplotlib.org/) and [numpy](http://www.num
 
 Note: Python 2.7 and IPython Notebook are included with [anaconda](https://store.continuum.io/cshop/anaconda/), which is probably the fastest way to get requirements up to speed.
 
-# For the CHAD implementation:
+## For the CHAD implementation:
 
 Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
 
-### Setup
+# Setup
 
 After downloading the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now), run 'ipython notebook' within your .../ClickHist/ folder. From there, you can test ClickHist by simply opening the ClickHistLoader_RandomData IPython notebook and run it!
 
-### Creating a ClickHist Instance
+# Creating a ClickHist Instance
 
 ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
@@ -36,11 +36,11 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 <b>xFmtStr</b> and <b>yFmtStr</b>: Format strings to indicate how the axis labels should appear. Default is "{:.1f}", or 1 number after the decimal point. (For more information on Python format strings, see here.)
 
-For the CHAD implementation:
+## For the CHAD implementation:
 
 (Coming soon!)
 
-### Output
+# Output
 
 For the CHAD implementation:
 
@@ -60,10 +60,10 @@ Running the .isl script in the .../ClickHist/Bundles/Images/ folder will generat
 
 (For help with Unidata's IDV and how to use .xidv and .zidv bundles as well as .isl scripts, see the [official IDV documentation](http://www.unidata.ucar.edu/software/idv/docs/userguide/toc.html#index.html).)
 
-### Editing the ClickHistLoader
+# Editing the ClickHistLoader
 
 In general, an effort has been made to make the user-editable parts of the notebooks in the first cell and not elsewhere. If you can find an instance of something that is likely to be changed in another implementation and should be moved to the first cell, please let me know.
 
-### Creating a Custom ClickHistDo
+# Creating a Custom ClickHistDo
 
 (Coming soon! For an example of one, look at ClickHist_IDV.py and ClickHistDo_IDV.py.)
