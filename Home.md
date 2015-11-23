@@ -1,4 +1,4 @@
-All questions can be posted on GitHub as an issue or E-mailed to [Matthew Niznik](mailto:matthew.niznik9@gmail.com)
+All questions can be posted on GitHub as an issue or emailed to [Matthew Niznik](mailto:matthew.niznik9@gmail.com)
 
 # System Requirements
 
