@@ -1,7 +1,7 @@
 All questions can be posted on GitHub as an issue or emailed to matthew.niznik9@gmail.com
 
-Current as of V0.23<br>
-<b>Last Edited</b>: 1/6/2016
+<b>Last Edited</b>: 1/6/2016<br>
+(Current as of Version 0.23)
 
 # System Requirements
 
