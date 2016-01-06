@@ -1,5 +1,8 @@
 All questions can be posted on GitHub as an issue or emailed to matthew.niznik9@gmail.com
 
+Current as of V0.23
+Last Edited 1/6/2016
+
 # System Requirements
 
 OS X or Linux<br>
@@ -42,23 +45,28 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 <b>xFmtStr</b> and <b>yFmtStr</b>: Format strings to indicate how the axis labels should appear. Default is "{:.1f}", or 1 number after the decimal point. (For more information on Python format strings, see here.)
 
+<b>metadata</b>: Information about the source of the data that will be displayed in a pop-up box when the .xidv bundle is loaded and as overlay text for any movies or images generated with the .isl script.
+
 ## For the CHAD implementation:
 
 In addition to the above, CHAD also needs a functioning ClickHistDo (in the file ClickHistDo_IDV.py):
 
-ClickHistDo(lons,lats,times,**kwargs)
+ClickHistDo(lons,lats,times,startDatetime,bundleInFilename,**kwargs)
 
 <b>lons</b>: an array containing the longitudes of the x and y data passed to ClickHist
 <b>lats</b>: an array containing the latitudes of the x and y data passed to ClickHist
-<b>times</b>: an array containing the times of the x and y data passed to ClickHist
+<b>times</b>: an array containing the times of the x and y data passed to ClickHist (as indicated in the notebooks, this should be converted from its default units to seconds for compatibility)
+<b>startDatetime</b>: a python datetime object that is the reference point from which the
+values in <i>times</i> differ (e.g. if <i>startDatetime</i> is January 1, 2005 at 0:00, then datetime.datetime(2005,1,1,0,0,0), and the values in <i>times</i> should be 'seconds since Jan 1, 2005 0:00)
+<b>bundleInFilename</b>: the filename with .xidv extension (but without path - this is taken care of in the code) of the template bundle that will be processed into any ClickHist output
 
 ### **kwargs (optional keyword arguments):
 
 <b>xVarName</b> and <b>yVarName</b>: Variable names to be used in the output IDV bundle files. Defaults are 'xVar' and 'yVar'.
 
-<b>xPer</b> and <b>yPer</b>: Data percentiles for xData and yData so that the filenames can be properly descriptive
+<b>lonOffset</b> and <b>latOffset</b>: The distance, in degrees, from the center of the display window in IDV to any edge in the horizontal (longitude) or vertical (latitude) (e.g. lonOffset = 5.0 means the distance from screen bottom to top is 10 degrees)
 
-<b>metadata</b>: Text description that will pop-up when the IDV bundle is loaded
+<b>dtFromCenter</b>: The amount of time that precedes and follows the central time in the time controls (e.g. 2 hours means that the loop will start 2 hours before the event and end 2 hours afterwards)
 
 These two pieces are assembled in the final cell of the CHAD notebook. ClickHist.setDo() takes a ClickHistDo module and stores it so that when the time comes, those instructions can be executed.
 
@@ -66,19 +74,19 @@ These two pieces are assembled in the final cell of the CHAD notebook. ClickHist
 
 ## For the CHAD implementation:
 
-After a successful second click, CHAD should output an .xidv bundle in the .../ClickHist/Bundles/ folder as well as an .isl file in the .../ClickHist/Bundles/Images/ folder. The format for the filename is as follows:
+After a successful second click, CHAD should output an .xidv bundle in the .../ClickHist/Output/GeneratedBundles/ folder as well as an .isl file in the .../ClickHist/Output/ImageScripts/ folder. The format for the filename is as follows:
 
 xVar_yVar_percentileXVar_percentileYVar_degE_degN_YYYYMMDD_HHMM.xidv
 
 <b>xVar</b>, <b>yVar</b>: The x and y variable names used in the CHAD that generated this file
 
-<b>percentileXVar</b>, <b>percentileYVar</b>: The percentiles into which the particular x and y data fall, calculated using all data that was loaded upon that CHAD's creation
+<b>percentileXVar</b>, <b>percentileYVar</b>: The percentiles into which the particular x and y data fall, calculated using all data that was loaded upon that CHAD's creation multiplied by 10000 and truncated (e.g. 95.243 percentile would appear as 95243 in the filename)
 
-<b>degE</b>, <b>degN</b>: The central location of the event (degrees West are 360-degE while degrees South are negative)
+<b>degE</b>, <b>degN</b>: The central location of the event (degrees West should be 360-degE while degrees South are negative)
 
 <b>YYYYMMDD_HHMM</b>: The year, month, day, hour, and minute of the event upon which the bundle's time axis is centered
 
-Running the .isl script in the .../ClickHist/Bundles/Images/ folder will generate a movie, still image, and .zidv bundle whose names match the .xidv bundle. While the movie and image appear in the .../ClickHist/Bundles/Images/ folder, the .zidv bundle appears in the .../ClickHist/Bundles/ folder.
+Running the .isl script in the .../ClickHist/Output/ImageScripts/ folder will generate a movie, still image, and .zidv bundle whose names match the .xidv bundle. While the movie and image appear in the .../ClickHist/Output/Images/ folder, the .zidv bundle appears in the .../ClickHist/Output/GeneratedBundlesZ/ folder.
 
 (For help with Unidata's IDV and how to use .xidv and .zidv bundles as well as .isl scripts, see the [official IDV documentation](http://www.unidata.ucar.edu/software/idv/docs/userguide/toc.html#index.html).)
 
