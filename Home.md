@@ -1,27 +1,39 @@
-All questions can be posted on GitHub as an issue or emailed to matthew.niznik9@gmail.com
+All questions can be posted on GitHub as an issue or emailed to matt@matthewniznik.com
 
-<b>Last Edited</b>: 1/6/2016<br>
-(Current as of Version 0.23)
+<b>Last Edited</b>: 1/27/2016<br>
+(Current as of Version 0.26.1)
 
 # System Requirements
 
 OS X or Linux<br>
-Python 2.7 (with [matplotlib](http://matplotlib.org/) and [numpy](http://www.numpy.org/) packages, Python 3.x support in planning)<br>
+Python 2.7/3.x with [matplotlib](http://matplotlib.org/) V1.4.3 (NOTE: not most recent) and [scipy](http://www.scipy.org/) (includes numpy) packages<br>
 [IPython Notebook](http://ipython.org/)<br>
 
-Note: Python 2.7 and IPython Notebook are included with [anaconda](https://store.continuum.io/cshop/anaconda/), which is probably the fastest way to get requirements up to speed.
+<b>Easy Recommended Setup:</b> If you use [anaconda](https://store.continuum.io/cshop/anaconda/), you can use the .yml files included in the repository to create environments on your machine that have the most recently tested versions of packages installed ([instructions](http://conda.pydata.org/docs/using/envs.html#use-environment-from-file)).
 
 ## For the CHAD implementation:
 
-[netCDF4](https://github.com/Unidata/netcdf4-python) Python Package
+[netCDF4](https://github.com/Unidata/netcdf4-python) Python Package V1.1.8 (NOTE: not most recent)
 
 (If you use the anaconda installer, please note that you must manually download netCDF4 using 'conda install netCDF4' in a terminal)
 
 Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
 
-# Setup
+<b>Easy Recommended Setup:</b> Just install IDV at the link above (netCDF4 is included in the default ClickHist environments even though it needn't be.)
 
-After downloading the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now), run 'ipython notebook' within your .../ClickHist/ folder. From there, you can test ClickHist by simply opening the ClickHistLoader_RandomData IPython notebook and run it!
+# Getting Started
+
+<b>Easy Recommended Setup:</b> (Here I use the 'clickhist' environment as an example, but you can do the same way with 'clickhist3.') If you are using anaconda, activate the clickhist (with python 2.7) environment with:
+
+`conda env create -f clickhist.yml`
+
+Then activate the environment with:
+
+`source activate clickhist`
+
+(The rest applies whether or not you've done the above in anaconda.)
+
+Then download the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now). Run 'ipython notebook' within your .../ClickHist/ folder. From there, you can test ClickHist by simply opening the ClickHistLoader_RandomData IPython notebook and running it!
 
 # Creating a ClickHist Instance
 
