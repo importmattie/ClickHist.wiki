@@ -1,39 +1,42 @@
 All questions can be posted on GitHub as an issue or emailed to matt@matthewniznik.com
 
-<b>Last Edited</b>: 1/27/2016<br>
+**Last Edited:** 1/27/2016<br>
 (Current as of Version 0.26.1)
+
+Before you get started, quickly check the system requirements to make sure you are running a supported Operating System. Then you can jump to the "Dive Right In" section for a fast start using the recommended installation method.
 
 # System Requirements
 
-OS X or Linux<br>
-Python 2.7/3.x with [matplotlib](http://matplotlib.org/) V1.4.3 (NOTE: not most recent) and [scipy](http://www.scipy.org/) (includes numpy) packages<br>
-[IPython Notebook](http://ipython.org/)<br>
+**For ClickHist:**
 
-<b>Easy Recommended Setup:</b> If you use [anaconda](https://store.continuum.io/cshop/anaconda/), you can use the .yml files included in the repository to create environments on your machine that have the most recently tested versions of packages installed ([instructions](http://conda.pydata.org/docs/using/envs.html#use-environment-from-file)).
+Operating System: Mac OS X or Linux<br>
+Python 2.7/3.4 (other versions may work, but untested)<br>
+(specific Python packages needed: [matplotlib](http://matplotlib.org/) (v1.4.3), [scipy](scipy.org) (latest), [numpy](numpy.org) (latest))<br>
+[IPython](http://ipython.org/) with IPython Notebook using the same version of Python as above<br>
 
-## For the CHAD implementation:
+**For CHAD:**
 
-[netCDF4](https://github.com/Unidata/netcdf4-python) Python Package V1.1.8 (NOTE: not most recent)
-
-(If you use the anaconda installer, please note that you must manually download netCDF4 using 'conda install netCDF4' in a terminal)
-
+(specific Python packages needed for CHAD: [netcdf4](https://github.com/Unidata/netcdf4-python) (v1.1.8))<br>
 Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
 
-<b>Easy Recommended Setup:</b> Just install IDV at the link above (netCDF4 is included in the default ClickHist environments even though it needn't be.)
+# Drive Right In
 
-# Getting Started
+Here we will use an easy recommended setup to get you started on ClicHist quickly! (If you are installing Python and the required packages in a different way, you'll only need to follow steps 2.5 (only if you are using CHAD), 5, and 6.)
 
-<b>Easy Recommended Setup:</b> (Here I use the 'clickhist' environment as an example, but you can do the same way with 'clickhist3.') If you are using anaconda, activate the clickhist (with python 2.7) environment with:
+(1) Download [anaconda](https://store.continuum.io/cshop/anaconda/).<br>
+(2) Download the .yml files, the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now).<br>
+(2.5) (Download [IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you're using CHAD.)<br>
+(3) Create the clickhist (with python 2.7) environment with the following command from the same directory as the .yml file:
 
-`conda env create -f clickhist.yml`
+`conda env create -f clickhist.yml`<br>
 
-Then activate the environment with:
+(4) Activate the environment with:
 
-`source activate clickhist`
+`source activate clickhist`<br>
 
-(The rest applies whether or not you've done the above in anaconda.)
+(5) Run 'ipython notebook' within your .../ClickHist/ folder.<br>
 
-Then download the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now). Run 'ipython notebook' within your .../ClickHist/ folder. From there, you can test ClickHist by simply opening the ClickHistLoader_RandomData IPython notebook and running it!
+(6) From there, you can test ClickHist by simply opening the ClickHistLoader_RandomData IPython notebook and running it!<br>
 
 # Creating a ClickHist Instance
 
