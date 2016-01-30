@@ -1,5 +1,8 @@
 All questions can be posted on GitHub as an issue or emailed to matt@matthewniznik.com
 
+ClickHist is funded by NASA grant NNX14AR75G, PI: Brian Mapes, University of Miami
+We gratefully acknowledge this financial support.
+
 **Last Edited:** 1/27/2016<br>
 (Current as of Version 0.26.1)
 
