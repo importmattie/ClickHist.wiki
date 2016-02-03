@@ -13,13 +13,13 @@ Before you get started, quickly check the system requirements to make sure you a
 **For ClickHist:**
 
 Operating System: Mac OS X or Linux<br>
-Python 2.7/3.4 (other versions may work, but untested)<br>
-(specific Python packages needed: [matplotlib](http://matplotlib.org/) (v1.4.3), [scipy](scipy.org) (latest), [numpy](numpy.org) (latest))<br>
+Python 2.7/3.5 (other versions may work, but untested)<br>
+(specific Python packages needed: [matplotlib](http://matplotlib.org/), [scipy](scipy.org), [numpy](numpy.org))<br>
 [IPython](http://ipython.org/) with IPython Notebook using the same version of Python as above<br>
 
 **For CHAD:**
 
-(specific Python packages needed for CHAD: [netcdf4](https://github.com/Unidata/netcdf4-python) (v1.1.8))<br>
+(specific Python packages needed for CHAD: [netcdf4](https://github.com/Unidata/netcdf4-python))<br>
 Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you want .zidv functionality to work)
 
 # Drive Right In
@@ -27,13 +27,25 @@ Unidata's Integrated Data Viewer ([IDV](http://www.unidata.ucar.edu/downloads/id
 Here we will use an easy recommended setup to get you started on ClicHist quickly! (If you are installing Python and the required packages in a different way, you'll only need to follow steps 2.5 (only if you are using CHAD), 5, and 6.)
 
 (1) Download [anaconda](https://store.continuum.io/cshop/anaconda/).<br>
-(2) Download the .yml files, the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now).<br>
+(2) Download the notebooks, all ClickHist and ClickHistDo modules, and the IDV load bundles from ClickHist on Github to your favorite directory (let's call it .../ClickHist/ for now).<br>
 (2.5) (Download [IDV](http://www.unidata.ucar.edu/downloads/idv/nightly/index.jsp), latest nightly build if you're using CHAD.)<br>
-(3) Create the clickhist (with python 2.7) environment with the following command from the same directory as the .yml file:
+(3) Create a clickhist environment with one the following commands. (You can change the name after the `-n` flag to something else):
 
-`conda env create -f clickhist.yml`<br>
+Bare Minimum ClickHist (No IDV/netCDF4):
 
-(4) Activate the environment with:
+**Python 2.7:** `conda create -n clickhist python=2.7 scipy matplotlib ipython notebook qtconsole`<br>
+**Python 3.5:** `conda create -n clickhist python=3.5 scipy matplotlib ipython notebook qtconsole`<br>
+
+CHAD:
+
+**Python 2.7:** `conda create -n clickhist python=2.7 scipy matplotlib ipython notebook qtconsole basemap netcdf4`<br>
+**Python 3.5:** `conda create -n clickhist python=3.5 scipy matplotlib ipython notebook qtconsole basemap netcdf4`<br>
+
+This command is recommended if you have issues with matplotlib or netCDF4 crashing:
+
+**Python 2.7** `conda create -n clickhist python=2.7 scipy matplotlib=1.4.3 ipython notebook qtconsole basemap netcdf4=1.1.8`<br>
+
+(4) Activate the environment with (if you changed the name in (3), change it here too):
 
 `source activate clickhist`<br>
 
