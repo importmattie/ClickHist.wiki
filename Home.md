@@ -3,8 +3,8 @@ All questions can be posted on GitHub as an issue or emailed to matt@matthewnizn
 ClickHist is funded by NASA grant NNX14AR75G, PI: Brian Mapes, University of Miami<br>
 We gratefully acknowledge this financial support.
 
-**Last Edited:** 1/27/2016<br>
-(Current as of Version 0.26.1)
+**Last Edited:** 2/3/2016<br>
+(Current as of Version 0.28)
 
 Before you get started, quickly check the system requirements to make sure you are running a supported Operating System. Then you can jump to the "Dive Right In" section for a fast start using the recommended installation method.
 
@@ -89,6 +89,7 @@ ClickHistDo(lons,lats,times,startDatetime,bundleInFilename,**kwargs)
 <b>startDatetime</b>: a python datetime object that is the reference point from which the
 values in <i>times</i> differ (e.g. if <i>startDatetime</i> is January 1, 2005 at 0:00, then datetime.datetime(2005,1,1,0,0,0), and the values in <i>times</i> should be 'seconds since Jan 1, 2005 0:00)
 <b>bundleInFilename</b>: the filename with .xidv extension (but without path - this is taken care of in the code) of the template bundle that will be processed into any ClickHist output
+<b>sessionLogFilename</b>: the filename (without .ipynb extension) that the user's progress will be saved to
 
 ### **kwargs (optional keyword arguments):
 
