@@ -64,6 +64,8 @@ ClickHist(xBinEdges,yBinEdges,xData,yData,**kwargs)
 
 <b>metadata</b>: A descriptive string that can be passed to whatever output the ClickHistDo is directed to make.
 
+<b>quantiles</b>: A list of positions along the data in x and y (i.e. 95th percentile == 0.95) to draw light dotted lines. This is a visual aid for finding, say, the top 1% of cases along either axis.
+
 # Output
 
 Each time a second click is made, ClickHist stores a snapshot of itself in the directory ClickHist/Output/Tmp/. Using a ClickHistDo, you can add additional functionality.
